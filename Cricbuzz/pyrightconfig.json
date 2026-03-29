@@ -1,0 +1,10 @@
+{
+  "typeCheckingMode": "standard",
+  "reportUnknownVariableType": "warning",
+  "reportUnknownArgumentType": "warning",
+  "reportUnknownMemberType": "warning",
+  "reportUnknownParameterType": "warning",
+  "reportGeneralTypeIssues": true,
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.10"
+}
